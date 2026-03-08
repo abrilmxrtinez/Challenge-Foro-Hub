@@ -1,9 +1,7 @@
 
-# Foro Hub API
+## Foro Hub API
 
-Proyecto del challenge de Alura para crear una API REST de foro.
-
-## Tecnologías
+## Tecnologías usadas 
 
 - Java 17
 - Spring Boot
@@ -18,7 +16,7 @@ GET /topicos
 POST /topicos  
 DELETE /topicos/{id}
 
-## Ejecutar
+## como ejecutar
 
 1 Crear base de datos:
 
